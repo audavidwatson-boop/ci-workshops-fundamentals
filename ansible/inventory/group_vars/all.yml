@@ -1,0 +1,23 @@
+aaa_authorization:
+  exec:
+    default: group radius local
+
+radius_servers:
+   - host: 192.168.1.10
+     vrf: MGMT
+     key: radiusserverkey
+   - host: 192.168.1.11
+     vrf: MGMT
+     key: newradkey
+
+ip_radius_source_interfaces:
+  - name: Management1
+    vrf: MGMT
+
+name_servers:
+  - 1.1.1.1
+  - 4.4.4.4
+  - 8.8.8.8
+
+clock:
+  timezone: EST5EDT
